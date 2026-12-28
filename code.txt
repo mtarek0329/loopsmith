@@ -1,0 +1,4 @@
+while (x < 10) {
+    printf("value", x);
+    x = x + 1;
+}

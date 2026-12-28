@@ -1,0 +1,5 @@
+__pycache__/
+assembly.txt
+complete_output.txt
+lexeme_table.txt
+syntax_tree.txt
