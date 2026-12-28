@@ -1,4 +1,4 @@
-# While Statement Compiler
+# Loopsmith
 
 A small compiler for `while` loops, written in plain Python for a compiler design course.
 
